@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+}
+
+.container {
+  height: 100dvh;
+  background-color: #06c167;
+  padding: 4rem 2rem;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: aliceblue;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 5px 5px 5px 0px rgb(88, 88, 88);
+  max-width: 400px;
+  margin-inline: auto;
+}
+
+.circle-icon {
+  background-color: lightgreen;
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon {
+  color: lightcoral;
+  width: 64px;
+  height: 64px;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  width: 100%;
+  object-fit: cover;
+}
